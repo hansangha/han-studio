@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>한스튜디오 | 펜션·미용실·가게 홈페이지 제작</title>
+<meta name="description" content="한스튜디오는 펜션, 숙박업, 미용실, 카페, 음식점 등 소상공인 가게의 홈페이지를 만드는 제작 스튜디오입니다.">
+<meta property="og:title" content="한스튜디오 | 펜션·미용실·가게 홈페이지 제작">
+<meta property="og:description" content="소상공인 가게 홈페이지를 만드는 제작 스튜디오">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600;800&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<!-- 상단 메뉴 -->
+<header class="top">
+  <a class="logo" href="#top"><span class="seal" aria-hidden="true">한</span>한스튜디오</a>
+  <nav id="nav" aria-label="주요 메뉴">
+    <a href="#works">디자인 시안</a>
+    <a href="#services">제작 분야</a>
+    <a href="#fields">업종</a>
+    <a href="#process">진행 과정</a>
+  </nav>
+  <a class="btn light" href="#contact">제작 문의</a>
+  <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><i></i><i></i></button>
+</header>
+
+<main id="main">
+
+<!-- 첫 화면 -->
+<section class="hero">
+  <div class="copy">
+    <h1>우리 가게의<br>두 번째 간판을 답니다</h1>
+    <p>한스튜디오는 펜션, 숙박업소, 미용실, 카페처럼 사장님이 직접 꾸려가는 가게의 홈페이지를 만듭니다. 손님이 궁금해하는 것부터 보기 쉽게 담습니다.</p>
+  </div>
+  <svg class="art" viewBox="0 0 1400 560" preserveAspectRatio="xMidYMin slice" role="img" aria-label="동네 가게 옆에 펜션 홈페이지가 열린 PC 화면과 미용실 홈페이지가 열린 휴대전화가 놓인 그림">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd0f2"/><stop offset="1" stop-color="#e8f6fd"/></linearGradient>
+      <clipPath id="win"><rect x="370" y="20" width="700" height="560" rx="16"/></clipPath>
+      <clipPath id="tel"><rect x="1012" y="172" width="196" height="420" rx="22"/></clipPath>
+    </defs>
+    <path d="M0 400C260 300 420 470 720 380S1180 250 1400 340V560H0Z" fill="#b32412"/>
+    <path d="M0 490C300 400 560 540 860 470S1240 400 1400 450V560H0Z" fill="#981b0c"/>
+
+    <!-- 동네 가게 -->
+    <path d="M96 150H420V580H96Z" fill="#7d1508"/>
+    <path d="M76 130H400V580H76Z" fill="#fff8f5"/>
+    <path d="M62 112H414V136H62Z" fill="#1d1418"/>
+    <rect x="100" y="156" width="200" height="60" rx="6" fill="#1d1418"/>
+    <text x="200" y="197" font-size="30" text-anchor="middle" fill="#fff" class="h">우리 가게</text>
+    <path d="M62 236H414V286H62Z" fill="#a9dcf7"/>
+    <path d="M62 236h50v50H62ZM162 236h50v50h-50ZM262 236h50v50h-50ZM362 236h52v50h-52Z" fill="#fff"/>
+    <g fill="#a9dcf7"><circle cx="137" cy="286" r="25"/><circle cx="237" cy="286" r="25"/><circle cx="337" cy="286" r="25"/></g>
+    <g fill="#fff"><circle cx="87" cy="286" r="25"/><circle cx="187" cy="286" r="25"/><circle cx="287" cy="286" r="25"/></g>
+    <path d="M62 286h50a25 25 0 0 1-50 0ZM162 286h50a25 25 0 0 1-50 0ZM262 286h50a25 25 0 0 1-50 0Z" fill="#e6d3cd"/>
+    <path d="M100 336H232V500H100Z" fill="#ffd27a"/><path d="M100 336h60L100 430Z" fill="#ffe5ae"/>
+    <path d="M100 454H232V464H100Z" fill="#8a4a2c"/>
+    <g fill="#d12f1b"><circle cx="126" cy="436" r="18"/><path d="M160 424h26v30h-26Z"/></g><path d="M200 454c-4-40 26-40 22 0Z" fill="#1d1418"/>
+    <path d="M256 336H346V580H256Z" fill="#8a4a2c"/><path d="M268 350H334V480H268Z" fill="#ffd27a"/>
+    <g transform="rotate(-5 301 410)"><rect x="274" y="392" width="54" height="34" rx="4" fill="#d12f1b"/><text x="301" y="415" font-size="16" text-anchor="middle" fill="#fff" class="w">영업중</text></g>
+
+    <!-- 펜션 홈페이지 -->
+    <rect x="388" y="40" width="700" height="560" rx="16" fill="#7d1508"/>
+    <g clip-path="url(#win)">
+      <rect x="370" y="20" width="700" height="560" fill="#fff"/>
+      <rect x="370" y="64" width="700" height="316" fill="url(#sky)"/>
+      <circle cx="860" cy="120" r="30" fill="#fff"/>
+      <path d="M370 300 500 226 610 286 760 180 900 270 1010 200 1070 236V380H370Z" fill="#79b8cf"/>
+      <path d="M370 330C520 280 640 340 780 306S980 290 1070 310V380H370Z" fill="#3e8068"/>
+      <path d="M720 226 806 166 892 226V350H720Z" fill="#fff"/><path d="M806 166 892 226V350H850V198Z" fill="#dfe7ea"/>
+      <path d="M704 236 806 160 908 236 898 246 806 178 714 246Z" fill="#1d1418"/>
+      <path d="M744 250h40v36h-40ZM828 250h40v36h-40Z" fill="#ffd27a"/><path d="M786 292h40v58h-40Z" fill="#8a4a2c"/>
+      <g fill="#265443"><path d="M650 350 680 240 710 350ZM910 350 942 220 974 350ZM960 356 984 270 1008 356Z"/></g>
+      <path d="M370 350C560 334 800 358 1070 340V380H370Z" fill="#265443"/>
+      <rect x="370" y="20" width="700" height="44" fill="#1d1418"/>
+      <circle cx="394" cy="42" r="6" fill="#ff8a75"/><circle cx="414" cy="42" r="6" fill="#ffd8d0"/><circle cx="434" cy="42" r="6" fill="#a9dcf7"/>
+      <rect x="470" y="31" width="260" height="22" rx="11" fill="#43343a"/>
+      <text x="406" y="136" font-size="38" class="h">숲에서 깨어나는</text>
+      <text x="406" y="184" font-size="38" class="h">하루펜션</text>
+      <rect x="406" y="208" width="132" height="44" rx="22" fill="#d12f1b"/><text x="472" y="236" font-size="16" text-anchor="middle" fill="#fff" class="w">객실 보기</text>
+      <g transform="translate(406 404)">
+        <rect width="180" height="96" fill="#ffd8d0"/><path d="M20 96V58h110v38ZM20 58V34h14v24Z" fill="#d12f1b"/><path d="M36 58h34v-12H36Z" fill="#fff"/><rect x="142" y="18" width="24" height="34" fill="#fff"/>
+        <text y="126" font-size="17" class="w">숲 전망 객실</text>
+      </g>
+      <g transform="translate(610 404)">
+        <rect width="180" height="96" fill="#a9dcf7"/><ellipse cx="90" cy="70" rx="68" ry="20" fill="#fff"/><ellipse cx="90" cy="66" rx="54" ry="13" fill="#4aa3c9"/><path d="M60 40q8-10 0-20M90 40q8-10 0-20M120 40q8-10 0-20" stroke="#fff" stroke-width="5" fill="none"/>
+        <text y="126" font-size="17" class="w">노천 스파</text>
+      </g>
+      <g transform="translate(814 404)">
+        <rect width="180" height="96" fill="#ffd27a"/><path d="M50 48h80q-6 30-40 30T50 48Z" fill="#1d1418"/><path d="M66 74 54 96M114 74l12 22" stroke="#1d1418" stroke-width="5"/><path d="M60 42h60" stroke="#d12f1b" stroke-width="10"/>
+        <text y="126" font-size="17" class="w">바비큐장</text>
+      </g>
+    </g>
+
+    <!-- 미용실 휴대전화 -->
+    <g class="phone">
+    <rect x="1018" y="178" width="212" height="430" rx="30" fill="#7d1508"/>
+    <rect x="1004" y="164" width="212" height="430" rx="30" fill="#1d1418"/>
+    <g clip-path="url(#tel)">
+      <rect x="1012" y="172" width="196" height="420" fill="#fff"/>
+      <rect x="1012" y="172" width="196" height="184" fill="#ffd8d0"/>
+      <path d="M1058 356C1040 200 1180 196 1164 356Z" fill="#1d1418"/>
+      <path d="M1098 300h26v30h-26Z" fill="#cf8768"/><path d="M1064 356c0-46 94-46 94 0Z" fill="#d12f1b"/>
+      <ellipse cx="1111" cy="276" rx="29" ry="36" fill="#f6c0a5"/>
+      <path d="M1080 278C1080 232 1140 226 1142 280 1136 262 1128 254 1118 250 1106 262 1092 264 1080 278Z" fill="#1d1418"/>
+      <path d="M1097 278v4M1124 278v4M1103 294q8 6 16 0" stroke="#1d1418" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+      <text x="1030" y="394" font-size="22" class="h">오늘의 머리</text>
+      <g font-size="15" class="b"><text x="1030" y="424">커트</text><text x="1030" y="450">펌</text><text x="1030" y="476">염색</text></g>
+      <g fill="#eadad5"><rect x="1120" y="414" width="70" height="8"/><rect x="1120" y="440" width="70" height="8"/><rect x="1120" y="466" width="70" height="8"/></g>
+      <rect x="1030" y="494" width="160" height="42" rx="21" fill="#d12f1b"/><text x="1110" y="521" font-size="16" text-anchor="middle" fill="#fff" class="w">예약하기</text>
+    </g>
+    <rect x="1088" y="180" width="44" height="10" rx="5" fill="#1d1418"/>
+    </g>
+  </svg>
+</section>
+
+<!-- 디자인 시안 -->
+<section class="band" id="works">
+  <div class="wrap">
+    <div class="head">
+      <h2>업종이 다르면<br>첫 화면도 달라야 합니다</h2>
+      <div class="filters" id="filters" role="group" aria-label="시안 분류"></div>
+    </div>
+    <ul class="grid" id="grid"></ul>
+    <p class="note">‘제작 사례’ 표시가 있는 것은 실제로 만든 홈페이지이고, 나머지는 예시 시안입니다.</p>
+    <p class="center"><a class="btn line" href="#contact">우리 가게에 맞는 시안 문의하기</a></p>
+  </div>
+</section>
+
+<!-- 제작 분야 -->
+<section class="band dark" id="services">
+  <div class="wrap split">
+    <div class="sticky">
+      <h2 class="big">사장님은<br>가게만<br>돌보세요</h2>
+      <p>무엇을 써야 할지, 어떤 사진이 필요한지부터 함께 정리합니다. 홈페이지를 처음 만드는 가게도 어렵지 않게 진행합니다.</p>
+    </div>
+    <ul class="list">
+      <li>
+        <svg viewBox="0 0 96 96" aria-hidden="true"><path d="M18 44 48 18l30 26v40H18Z" fill="#fff"/><path d="M8 48 48 12l40 36-6 7-34-31-34 31Z" fill="#ff6a50"/><path d="M28 50h16v14H28ZM54 50h14v14H54Z" fill="#a9dcf7"/><path d="M40 68h16v16H40Z" fill="#1d1418"/></svg>
+        <div><h3>펜션·숙박 홈페이지</h3><p>객실 사진과 요금, 부대시설, 주변 여행지, 오시는 길을 담고 예약 창구로 연결합니다.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 96 96" aria-hidden="true"><path d="M30 60 70 12M66 60 26 12" stroke="#fff" stroke-width="8" stroke-linecap="round"/><circle cx="26" cy="70" r="12" fill="none" stroke="#ff6a50" stroke-width="8"/><circle cx="70" cy="70" r="12" fill="none" stroke="#ff6a50" stroke-width="8"/><circle cx="48" cy="38" r="4" fill="#1d1418"/></svg>
+        <div><h3>미용실·뷰티 홈페이지</h3><p>시술 메뉴와 가격, 스타일 사진, 디자이너 소개를 보기 쉽게 정리합니다.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 96 96" aria-hidden="true"><path d="M68 42h8a12 12 0 0 1 0 24h-8" fill="none" stroke="#a9dcf7" stroke-width="7"/><path d="M16 36h54v24q0 20-20 20H36q-20 0-20-20Z" fill="#fff"/><path d="M16 36h54v10H16Z" fill="#ff6a50"/><path d="M32 26q6-7 0-15M50 26q6-7 0-15" stroke="#ffd8d0" stroke-width="5" fill="none"/><path d="M10 84h66" stroke="#a9dcf7" stroke-width="6"/></svg>
+        <div><h3>음식점·카페·매장 홈페이지</h3><p>대표 메뉴와 상품, 영업시간, 주차 안내처럼 방문 전에 찾는 정보를 앞에 둡니다.</p></div>
+      </li>
+      <li>
+        <svg viewBox="0 0 96 96" aria-hidden="true"><rect x="20" y="10" width="52" height="70" fill="#7b666d"/><rect x="28" y="18" width="52" height="70" fill="#fff"/><path d="M36 34h34M36 46h34M36 58h18" stroke="#e5a497" stroke-width="5"/><path d="m52 76 4-14 24-24 10 10-24 24Z" fill="#ff6a50"/><path d="m52 76 4-14 10 10Z" fill="#a9dcf7"/></svg>
+        <div><h3>홈페이지 리뉴얼</h3><p>휴대전화에서 보기 불편하거나 오래된 가게 홈페이지를 새로 고칩니다.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 업종 -->
+<section class="band blush" id="fields">
+  <div class="wrap"><h2>이런 가게의<br>홈페이지를 만듭니다</h2></div>
+  <div class="flow" id="flow"></div>
+</section>
+
+<!-- 진행 과정 -->
+<section class="band" id="process">
+  <div class="wrap">
+    <h2>가게 사진 몇 장이면<br>시작할 수 있습니다</h2>
+    <ol class="steps">
+      <li><h3>가게 이야기 듣기</h3><p>어떤 손님이 오는지, 무엇을 알리고 싶은지 묻고 정리합니다.</p></li>
+      <li><h3>사진·내용 정리</h3><p>메뉴, 가격, 객실 같은 정보를 모아 보기 좋은 순서로 다듬습니다.</p></li>
+      <li><h3>디자인</h3><p>가게 분위기에 어울리는 첫 화면부터 제안합니다.</p></li>
+      <li><h3>제작·공개</h3><p>PC와 휴대전화에서 확인한 뒤 가게 주소로 공개합니다.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 문의 -->
+<section class="band red" id="contact">
+  <div class="wrap split">
+    <div>
+      <h2 class="big">어떤 가게를<br>하고 계세요?</h2>
+      <p>아직 준비된 자료가 없어도 괜찮습니다. 가게 이름과 업종, 필요한 내용만 편하게 알려주세요.</p>
+      <span class="stamp" aria-hidden="true">상담<br>환영</span>
+    </div>
+    <form id="form">
+      <label for="fName">가게 이름 또는 성함</label><input id="fName" name="name" required>
+      <label for="fReply">연락받을 전화번호 또는 이메일</label><input id="fReply" name="reply" required>
+      <label for="fType">업종</label>
+      <select id="fType" name="type"><option>펜션·숙박</option><option>미용실·뷰티</option><option>음식점·카페</option><option>매장·기타 업종</option><option>기존 홈페이지 리뉴얼</option></select>
+      <label for="fMsg">문의 내용</label><textarea id="fMsg" name="msg" rows="4" required></textarea>
+      <button class="btn dark" type="submit">문의 메일 쓰기</button>
+      <p id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- 하단 정보: 내용은 js/config.js에서 수정 -->
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="seal" aria-hidden="true">한</span>한스튜디오</a>
+    <dl id="info"></dl>
+    <p>© <span id="year">2026</span> 한스튜디오</p>
+  </div>
+</footer>
+
+<!-- 따라다니는 메뉴 -->
+<aside class="quick" id="quick" aria-label="빠른 메뉴" hidden>
+  <a class="hot" href="#contact">문의</a><a href="#works">시안</a><a href="#top">맨 위</a>
+</aside>
+
+<script src="js/config.js"></script>
+<script src="js/works.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
