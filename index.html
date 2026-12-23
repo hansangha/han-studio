@@ -95,12 +95,12 @@ svg text[fill="#fff"]{fill:#fff}
 /* 제작 사례와 시안 */
 .case{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);margin-top:44px;overflow:hidden;border-radius:14px;background:#fff;color:var(--ink)}
 .case img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.case div{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:clamp(22px,3vw,44px);border-left:1px solid #e6d9d5}
-.case b{margin-bottom:auto;padding:5px 14px;border-radius:5px;background:var(--red);color:#fff;font-size:15px}
-.case h3{margin-top:32px;font:800 clamp(32px,4vw,52px)/1.2 var(--title);letter-spacing:-.03em}
+.case div{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;padding:clamp(22px,3vw,44px);border-left:1px solid #e6d9d5}
+.case b{padding:5px 14px;border-radius:5px;background:var(--red);color:#fff;font-size:15px}
+.case h3{margin-top:20px;font:800 clamp(32px,4vw,52px)/1.2 var(--title);letter-spacing:-.03em}
 .case p{margin:8px 0 22px;color:var(--mute)}
-.go{color:var(--red);font-weight:700;text-decoration:underline;text-underline-offset:5px}
-.case:hover .go{color:var(--ink)}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:6px;background:var(--ink);color:#fff;font-weight:700}
+.case:hover .go{background:var(--red)}
 .bar{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;margin-top:64px}
 .filters{display:flex;flex-wrap:wrap;gap:4px 24px}
 .filters button{min-height:44px;padding:0;border:0;border-bottom:3px solid transparent;background:none;color:#cdbcc0;font:500 17px var(--body);cursor:pointer}
