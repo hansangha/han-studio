@@ -402,7 +402,7 @@ footer dt,footer p{color:#c3b2b6}
 
 <script>
 // 스튜디오 정보: 따옴표 안만 채우면 하단 정보와 문의 양식에 바로 반영됩니다.
-// 비워 둔 항목은 "입력 예정"으로 표시됩니다.
+// 비워 둔 항목은 하단에서 숨겨집니다.
 const STUDIO = {
   카카오톡: "https://open.kakao.com/o/sXexqK2i",  // 상담용 1:1 오픈채팅 주소
   대표: "",
@@ -476,12 +476,13 @@ $("#board").innerHTML = Object.entries(fields).map(([k, v]) => `<div><dt>${k}</d
 
 /* ---------- 하단 정보 ---------- */
 for (const [k, v] of Object.entries(STUDIO)) {
+  if (!v) continue; // 비워 둔 항목은 숨김
   const d = document.createElement("div"), t = document.createElement("dt"), c = document.createElement("dd");
   t.textContent = k;
   if (k === "카카오톡") {
     const a = document.createElement("a");
     a.href = v; a.target = "_blank"; a.rel = "noopener"; a.textContent = "1:1 채팅 상담"; c.append(a);
-  } else c.textContent = v || "입력 예정";
+  } else c.textContent = v;
   d.append(t, c); $("#info").append(d);
 }
 $("#year").textContent = new Date().getFullYear();
