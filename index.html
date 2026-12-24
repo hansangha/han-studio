@@ -404,7 +404,7 @@ footer dt,footer p{color:#c3b2b6}
 // 스튜디오 정보: 따옴표 안만 채우면 하단 정보와 문의 양식에 바로 반영됩니다.
 // 비워 둔 항목은 하단에서 숨겨집니다.
 const STUDIO = {
-  카카오톡: "https://open.kakao.com/o/sXexqK2i",  // 상담용 1:1 오픈채팅 주소
+  카카오톡: "https://pf.kakao.com/_QqlkX/chat",  // 상담용 카카오톡 채널 채팅 주소
   대표: "",
   전화: "",
   이메일: "",            // 하단에 표시할 이메일
@@ -498,8 +498,8 @@ btn.onclick = () => setMenu(!nav.classList.contains("open"));
 nav.onclick = e => { if (e.target.matches("a")) setMenu(false); };
 addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
 
-/* ---------- 문의: 내용을 복사하고 카카오톡 1:1 오픈채팅을 엽니다 ----------
-   오픈채팅은 글을 미리 채워 넣을 수 없어 복사 후 붙여넣기 방식을 씁니다. */
+/* ---------- 문의: 내용을 복사하고 카카오톡 채널 채팅을 엽니다 ----------
+   채널 채팅은 글을 미리 채워 넣을 수 없어 복사 후 붙여넣기 방식을 씁니다. */
 $("#chat").href = STUDIO.카카오톡;
 const copy = async text => {
   const t = document.createElement("textarea");
