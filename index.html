@@ -53,7 +53,7 @@ h3{font-size:21px;line-height:1.4}
 .seal{display:grid;place-items:center;width:34px;height:34px;border-radius:7px;background:var(--red);color:#fff;font:800 21px/1 var(--title)}
 nav{display:flex;gap:clamp(18px,2.6vw,38px);margin:0 clamp(20px,3vw,44px) 0 auto}
 nav a{display:flex;align-items:center;font-weight:500;box-shadow:inset 0 0 0 var(--red)}
-nav a:hover{box-shadow:inset 0 -4px 0 var(--red)}
+nav a:hover,nav a[aria-current]{box-shadow:inset 0 -4px 0 var(--red)}
 .cta{display:flex;align-items:center;padding:0 clamp(18px,3vw,40px);background:var(--ink);color:#fff;font-weight:700}
 .cta:hover{background:#43343a}
 .menu{display:none;min-width:64px;border:0;background:#fff;color:var(--ink);font:700 16px var(--body);cursor:pointer}
@@ -115,6 +115,18 @@ svg text[fill="#fff"]{fill:#fff}
 .rail p,.note{color:#cdbcc0;font-size:15px}
 .under{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;margin-top:28px}
 
+/* 제작 사례 페이지(works.html) */
+#cases-page h1{font-size:clamp(24px,2.8vw,38px)}
+.site{margin-top:clamp(28px,4vw,52px)}
+.site-head{display:flex;flex-wrap:wrap;gap:22px 60px;align-items:end;justify-content:space-between}
+.site-head h2{font-size:clamp(38px,5vw,68px);line-height:1.2}
+.site-head p{max-width:36em;margin-top:10px;color:#cdbcc0;font-size:17px}
+.site img{display:block;width:100%;height:auto;border-radius:10px}
+.shot{display:block;margin-top:32px}
+.shots{display:grid;grid-template-columns:2fr 1fr 1fr;gap:clamp(16px,3vw,40px);align-items:start;margin-top:clamp(24px,3vw,40px)}
+.shots figure{margin:0}
+.shots figcaption{margin-top:12px;color:#cdbcc0;font-size:15px}
+
 /* 진행 과정: 계단처럼 내려가는 단계 */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px}
 .steps li{padding:26px 24px 30px;border-radius:14px;background:var(--blush)}
@@ -163,6 +175,8 @@ footer dt,footer p{color:#c3b2b6}
   .dock{position:fixed;left:0;right:0;bottom:0;z-index:9;display:grid;place-items:center;min-height:56px;padding-bottom:env(safe-area-inset-bottom,0px);background:var(--red);border-top:2px solid #fff;color:#fff;font-weight:700}
 }
 @media(max-width:640px){
+  .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shots .half{grid-column:1/-1}
   .phone{display:none}
   .case{grid-template-columns:minmax(0,1fr)}
   .case div{border:0}
@@ -192,7 +206,7 @@ footer dt,footer p{color:#c3b2b6}
   <nav id="nav" aria-label="주요 메뉴">
     <a href="#fields">업종</a>
     <a href="#services">제작 분야</a>
-    <a href="#works">제작 사례</a>
+    <a href="works.html">제작 사례</a>
     <a href="#process">진행 과정</a>
   </nav>
   <a class="cta" href="#contact">제작 문의</a>
@@ -206,7 +220,7 @@ footer dt,footer p{color:#c3b2b6}
   <div class="copy">
     <h1>우리 가게의<br>두 번째 간판을 답니다</h1>
     <div><p>한스튜디오는 펜션, 숙박업소, 미용실, 카페처럼 사장님이 직접 꾸려가는 가게의 홈페이지를 만듭니다. 손님이 궁금해하는 것부터 보기 쉽게 담습니다.</p>
-    <a class="btn light" href="#contact">제작 문의</a><a class="btn ghost" href="#works">제작 사례 보기</a></div>
+    <a class="btn light" href="#contact">제작 문의</a><a class="btn ghost" href="works.html">제작 사례 보기</a></div>
   </div>
   <svg class="art" viewBox="0 0 1400 560" preserveAspectRatio="xMidYMin slice" role="img" aria-label="동네 가게 옆에 펜션 홈페이지가 열린 PC 화면과 미용실 홈페이지가 열린 휴대전화가 놓인 그림">
     <defs>
@@ -420,7 +434,8 @@ const WORKS = [
 {
 const $ = s => document.querySelector(s);
 
-/* ---------- 제작 사례와 시안: 목록은 js/works.js ---------- */
+/* ---------- 제작 사례와 시안(첫 페이지에만 있음): 목록은 js/works.js ---------- */
+if ($("#grid")) {
 const cases = WORKS.filter(w => w.url), samples = WORKS.filter(w => !w.url), rail = $("#grid");
 $("#cases").innerHTML = cases.map(w => `<a class="case" href="${w.url}" target="_blank" rel="noopener">
   <img src="${w.image}" alt="${w.name} 홈페이지 첫 화면">
@@ -453,6 +468,7 @@ const fields = {
   "매장": ["꽃집", "공방", "옷가게", "사진관", "세탁소", "인테리어", "필라테스", "반려동물 미용", "학원"],
 };
 $("#board").innerHTML = Object.entries(fields).map(([k, v]) => `<div><dt>${k}</dt><dd>${v.map(x => `<span>${x}</span>`).join("")}</dd></div>`).join("");
+}
 
 /* ---------- 하단 정보 ---------- */
 for (const [k, v] of Object.entries(STUDIO)) {
@@ -487,7 +503,7 @@ const watch = new IntersectionObserver(es => {
   es.forEach(x => x.isIntersecting ? seen.add(x.target) : seen.delete(x.target));
   $("#dock").hidden = seen.size > 0;
 });
-[".hero", "#contact", "footer"].forEach(s => watch.observe($(s)));
+document.querySelectorAll(".hero, #contact, footer").forEach(x => watch.observe(x));
 }
 </script>
 </body>
